@@ -321,12 +321,12 @@ function renderSettings(){
    '<button class="btn sec" id="imp">Nhập từ tệp JSON</button><input type="file" id="impF" accept=".json,application/json" class="hide"></div>';
 
   var gc=ghCfg(),gOn=isOn('gh');
-  h+='<div class="card"><h3>🐙 GitHub (tệp JSON trong repo)</h3>'+
-     (gOn?'<p class="hint">'+(gc.token?'✅ Đang kết nối — đọc &amp; ghi':'✅ Đang kết nối — chỉ đọc')+'</p>':'')+
+  h+='<div class="card"><h3>Thông Tin Kết Nối</h3>'+
+     (gOn?'<p class="hint">'+(gc.token?'✅ Đang kết nối dữ liệu':'✅ Chưa kết nối dữ liệu')+'</p>':'')+
      '<div class="two"><div><label>Tài khoản (owner)</label><input id="ghO" value="'+esc(gc.owner)+'" placeholder="ten-github"></div><div><label>Repo</label><input id="ghR" value="'+esc(gc.repo)+'" placeholder="ten-repo"></div></div>'+
      '<div class="two"><div><label>Nhánh</label><input id="ghB" value="'+esc(gc.branch)+'"></div><div><label>Thư mục</label><input id="ghD" value="'+esc(gc.dir)+'" placeholder="data"></div></div>'+
      '<label>Personal Access Token</label><input id="ghT" value="'+esc(gc.token)+'" placeholder="github_pat_..." autocomplete="off">'+
-     '<button class="btn" id="ghSave">Lưu &amp; đồng bộ</button>'+(gOn?'<button class="btn sec" id="ghOut">Ngắt kết nối GitHub</button>':'')+
+     '<button class="btn" id="ghSave">Lưu &amp; đồng bộ</button>'+(gOn?'<button class="btn sec" id="ghOut">Ngắt kết nối dữ liệu</button>':'')+
      '</div>';
 
   if(anyOn())h+='<div class="card"><button class="btn" id="syncNow">Đồng bộ ngay (tất cả các năm)</button></div>';
